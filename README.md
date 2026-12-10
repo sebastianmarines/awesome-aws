@@ -1002,6 +1002,7 @@ Community Repos:
 * [NixOS/nixops :fire::fire::fire::fire::fire:](https://github.com/NixOS/nixops) - Use NixOS to provision EC2 instances, S3 buckets, and other resources.
 * [someengineering/resoto :fire::fire::fire::fire::fire:](https://github.com/someengineering/resoto) - Improve visibility, control, cost, and compliance in your cloud.
 * [realadeel/CloudVac](https://github.com/realadeel/CloudVac) - Scan, inspect, and clean up unused resources across 20 regions with cost estimation and dependency-aware deletion.
+* [Clozq/spendfuse](https://github.com/Clozq/spendfuse) - Kill switch for runaway cloud spend: detects it from usage metrics within minutes and throttles or stops the resource causing it, with an MCP budget check for AI agents.
 
 ### Security
 
